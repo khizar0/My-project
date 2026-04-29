@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToyWonderland - Joyful Toys for Happy Kids</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-wrapper">
+        <div class="logo">
+          <span class="logo-icon">🎈</span>
+          <span class="logo-text">ToyWonderland</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#deals">Deals</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn-search" aria-label="Search">🔍</button>
+          <button class="btn-cart" aria-label="Cart">
+            🛒 <span class="cart-count">0</span>
+          </button>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="line-1">Where Every Toy</span>
+          <span class="line-2 highlight">Sparks Joy!</span>
+        </h1>
+        <p class="hero-subtitle">Discover amazing toys that inspire creativity, learning, and endless fun for children of all ages.</p>
+        <div class="hero-buttons">
+          <a href="#categories" class="btn btn-primary">Shop Now 🛍️</a>
+          <a href="#featured" class="btn btn-secondary">Explore ✨</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="toy-showcase">
+          <div class="toy-card floating">
+            <span class="toy-emoji">🧸</span>
+            <p>Teddy Bears</p>
+          </div>
+          <div class="toy-card floating delay-1">
+            <span class="toy-emoji">🚗</span>
+            <p>Toy Cars</p>
+          </div>
+          <div class="toy-card floating delay-2">
+            <span class="toy-emoji">🎨</span>
+            <p>Art Sets</p>
+          </div>
+          <div class="toy-card floating delay-3">
+            <span class="toy-emoji">🧩</span>
+            <p>Puzzles</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section id="categories" class="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">Find the perfect toy for every little explorer</p>
+      </div>
+      <div class="category-grid">
+        <div class="category-card" data-category="educational">
+          <div class="category-icon">📚</div>
+          <h3>Educational Toys</h3>
+          <p>STEM learning toys that make education fun</p>
+          <span class="category-count">50+ Items</span>
+        </div>
+        <div class="category-card" data-category="outdoor">
+          <div class="category-icon">⚽</div>
+          <h3>Outdoor Play</h3>
+          <p>Active toys for backyard adventures</p>
+          <span class="category-count">40+ Items</span>
+        </div>
+        <div class="category-card" data-category="creative">
+          <div class="category-icon">🎨</div>
+          <h3>Creative Arts</h3>
+          <p>Unleash imagination through art</p>
+          <span class="category-count">35+ Items</span>
+        </div>
+        <div class="category-card" data-category="plush">
+          <div class="category-icon">🧸</div>
+          <h3>Plush Toys</h3>
+          <p>Cuddly companions for comfort</p>
+          <span class="category-count">60+ Items</span>
+        </div>
+        <div class="category-card" data-category="building">
+          <div class="category-icon">🧱</div>
+          <h3>Building Blocks</h3>
+          <p>Construct amazing creations</p>
+          <span class="category-count">45+ Items</span>
+        </div>
+        <div class="category-card" data-category="games">
+          <div class="category-icon">🎲</div>
+          <h3>Board Games</h3>
+          <p>Family fun for everyone</p>
+          <span class="category-count">55+ Items</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Age Filter Section -->
+  <section class="age-filter">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Shop by Age</h2>
+        <p class="section-subtitle">Age-appropriate toys for every stage</p>
+      </div>
+      <div class="age-buttons">
+        <button class="age-btn active" data-age="0-2">0-2 Years</button>
+        <button class="age-btn" data-age="3-5">3-5 Years</button>
+        <button class="age-btn" data-age="6-8">6-8 Years</button>
+        <button class="age-btn" data-age="9-12">9-12 Years</button>
+        <button class="age-btn" data-age="13+">13+ Years</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section id="featured" class="featured">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Toys</h2>
+        <p class="section-subtitle">Handpicked favorites kids love</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All Toys</button>
+        <button class="filter-tab" data-filter="bestseller">Bestsellers</button>
+        <button class="filter-tab" data-filter="new">New Arrivals</button>
+        <button class="filter-tab" data-filter="sale">On Sale</button>
+      </div>
+      <div class="products-grid">
+        <div class="product-card" data-category="educational" data-age="3-5" data-tags="bestseller">
+          <div class="product-badge">Bestseller 🔥</div>
+          <div class="product-image">🤖</div>
+          <div class="product-info">
+            <h3>Robot Builder Kit</h3>
+            <p class="product-desc">Build & code your own robot</p>
+            <div class="product-meta">
+              <span class="age-range">Ages 3-5</span>
+              <span class="rating">⭐ 4.9</span>
+            </div>
+            <div class="product-price">
+              <span class="price">$49.99</span>
+              <span class="original-price">$59.99</span>
+            </div>
+            <button class="btn-add-cart">Add to Cart 🛒</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="creative" data-age="6-8" data-tags="new">
+          <div class="product-badge new">New ✨</div>
+          <div class="product-image">🎨</div>
+          <div class="product-info">
+            <h3>Deluxe Art Studio</h3>
+            <p class="product-desc">150+ piece art set</p>
+            <div class="product-meta">
+              <span class="age-range">Ages 6-8</span>
+              <span class="rating">⭐ 4.8</span>
+            </div>
+            <div class="product-price">
+              <span class="price">$34.99</span>
+            </div>
+            <button class="btn-add-cart">Add to Cart 🛒</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="building" data-age="9-12" data-tags="bestseller">
+          <div class="product-badge">Bestseller 🔥</div>
+          <div class="product-image">🏰</div>
+          <div class="product-info">
+            <h3>Castle Building Set</h3>
+            <p class="product-desc">1000+ piece medieval castle</p>
+            <div class="product-meta">
+              <span class="age-range">Ages 9-12</span>
+              <span class="rating">⭐ 4.9</span>
+            </div>
+            <div class="product-price">
+              <span class="price">$79.99</span>
+              <span class="original-price">$99.99</span>
+            </div>
+            <button class="btn-add-cart">Add to Cart 🛒</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="plush" data-age="0-2" data-tags="sale">
+          <div class="product-badge sale">Sale 💖</div>
+          <div class="product-image">🐻</div>
+          <div class="product-info">
+            <h3>Cuddly Bear</h3>
+            <p class="product-desc">Super soft plush teddy</p>
+            <div class="product-meta">
+              <span class="age-range">Ages 0-2</span>
+              <span class="rating">⭐ 4.7</span>
+            </div>
+            <div class="product-price">
+              <span class="price">$19.99</span>
+              <span class="original-price">$29.99</span>
+            </div>
+            <button class="btn-add-cart">Add to Cart 🛒</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="outdoor" data-age="6-8" data-tags="new">
+          <div class="product-badge new">New ✨</div>
+          <div class="product-image">🚲</div>
+          <div class="product-info">
+            <h3>Balance Bike</h3>
+            <p class="product-desc">Learn to ride with fun</p>
+            <div class="product-meta">
+              <span class="age-range">Ages 6-8</span>
+              <span class="rating">⭐ 4.8</span>
+            </div>
+            <div class="product-price">
+              <span class="price">$89.99</span>
+            </div>
+            <button class="btn-add-cart">Add to Cart 🛒</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="games" data-age="9-12" data-tags="bestseller">
+          <div class="product-badge">Bestseller 🔥</div>
+          <div class="product-image">🎲</div>
+          <div class="product-info">
+            <h3>Adventure Quest Game</h3>
+            <p class="product-desc">Epic family board game</p>
+            <div class="product-meta">
+              <span class="age-range">Ages 9-12</span>
+              <span class="rating">⭐ 4.9</span>
+            </div>
+            <div class="product-price">
+              <span class="price">$44.99</span>
+            </div>
+            <button class="btn-add-cart">Add to Cart 🛒</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Deals -->
+  <section id="deals" class="deals">
+    <div class="container">
+      <div class="deals-wrapper">
+        <div class="deal-banner deal-1">
+          <div class="deal-content">
+            <span class="deal-tag">Limited Offer</span>
+            <h3>Buy 2 Get 1 Free!</h3>
+            <p>On selected educational toys</p>
+            <a href="#featured" class="btn btn-white">Shop Now</a>
+          </div>
+          <div class="deal-emoji">📦</div>
+        </div>
+        <div class="deal-banner deal-2">
+          <div class="deal-content">
+            <span class="deal-tag">Seasonal</span>
+            <h3>Spring Sale - 30% OFF!</h3>
+            <p>Refresh your toy collection</p>
+            <a href="#featured" class="btn btn-white">Shop Sale</a>
+          </div>
+          <div class="deal-emoji">🌸</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Why Parents Love Us</h2>
+        <p class="section-subtitle">Trusted by families worldwide</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">✅</div>
+          <h3>Safety Certified</h3>
+          <p>All toys meet strict safety standards</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>Fast Shipping</h3>
+          <p>Free delivery on orders $50+</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">↩️</div>
+          <h3>Easy Returns</h3>
+          <p>30-day hassle-free return policy</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Customer care whenever you need</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-content">
+          <h2>🎁 Get 15% Off Your First Order!</h2>
+          <p>Subscribe to our newsletter for exclusive deals, new arrivals, and parenting tips.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <span class="logo-icon">🎈</span>
+            <span class="logo-text">ToyWonderland</span>
+          </div>
+          <p>Bringing joy to children everywhere with carefully curated toys that inspire, educate, and entertain.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">📹</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#deals">Deals</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="contact-info">
+            <li>📞 1-800-TOYS-123</li>
+            <li>✉️ hello@toywonderland.com</li>
+            <li>📍 123 Play Street, Fun City</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ToyWonderland. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
